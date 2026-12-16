@@ -1,0 +1,26 @@
+{
+  "title": "deterministic-topk-c17: Cross-Libc qsort Tie-Breaking Instability and L1D-Resident Deterministic Min-Heap Top-k (ZND-13)",
+  "description": "v1.1.0 (ACM/IEEE/USENIX empirical standard) zero-dependency ISO C17 artifact accompanying ZND-13. Demonstrates cross-libc non-determinism of naive qsort tie-breaking between MSVC UCRT and GNU glibc, and benchmarks a zero-malloc, stack-bounded (<2.1 KiB, L1D-resident, 0 __chkstk) deterministic O(N log k) Min-Heap with total lexicographic ordering (score DESC, id ASC) across k in {1..256} on bare-metal Windows and Linux.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Morbeck, R.",
+      "affiliation": "Merun Labs, Brasília, DF, Brazil",
+      "orcid": "0009-0009-8291-4263"
+    }
+  ],
+  "keywords": [
+    "Top-k selection",
+    "deterministic tie-breaking",
+    "qsort instability",
+    "min-heap",
+    "L1 data cache",
+    "zero-malloc",
+    "ISO C17",
+    "reproducibility"
+  ],
+  "language": "eng",
+  "version": "1.1.0"
+}

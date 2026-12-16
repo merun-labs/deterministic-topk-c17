@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.out
+*.asm
+*.pdb
+*.ilk
+*.exp
+*.lib
+fp_fma_strict
+fp_fma_fma
+fp_fma_fast
+branchless_bench
+topk_bench
+crc32c_bench
+__pycache__/
+*.pyc
+.DS_Store

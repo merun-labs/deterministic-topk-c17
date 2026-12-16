@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this artifact or protocol, please cite it as below."
+title: "deterministic-topk-c17: Cross-Libc qsort Tie-Breaking Instability and L1D-Resident Deterministic Min-Heap Top-k (ZND-13)"
+version: "1.1.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/merun-labs/deterministic-topk-c17"
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+keywords:
+  - Top-k selection
+  - deterministic tie-breaking
+  - qsort instability
+  - min-heap
+  - L1 data cache
+  - zero-malloc
+  - ISO C17
+  - reproducibility
