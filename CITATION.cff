@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this artifact or protocol, please cite it as below."
 title: "deterministic-topk-c17: Cross-Libc qsort Tie-Breaking Instability and L1D-Resident Deterministic Min-Heap Top-k (ZND-13)"
 version: "1.2.0"
+doi: "10.5281/zenodo.25341288"
 date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/merun-labs/deterministic-topk-c17"
