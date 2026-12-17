@@ -1,0 +1,11 @@
+DETERMINISTIC_TOPK v1.1 | pinned_core=2 | N=65536 | rounds=15
+TIE_PROBE N=1024 k=32 | naive_qsort_hash=0x4eb23fbbc3454806 | total_qsort_hash=0x4eb23fbbc3454806 | minheap_det_hash=0x4eb23fbbc3454806 | DET_EXACT=PASS | NAIVE_DIFF=NO
+TOPK k=  1 (heap=   8 B) | qsort= 4553.53 us | heap=  22.08 us | speedup=206.47x [206.25, 207.97] | rIQR= 0.77% | p=6.10e-05 | d=+1.00 | hash=0xd0ff862e | PASS
+TOPK k=  4 (heap=  32 B) | qsort= 5826.59 us | heap=  28.34 us | speedup=201.38x [200.73, 205.13] | rIQR= 1.95% | p=6.10e-05 | d=+1.00 | hash=0xfb653518 | PASS
+TOPK k=  8 (heap=  64 B) | qsort= 4423.81 us | heap=  22.36 us | speedup=197.12x [196.10, 198.07] | rIQR= 0.92% | p=6.10e-05 | d=+1.00 | hash=0x7dd6b936 | PASS
+TOPK k= 16 (heap= 128 B) | qsort= 4407.37 us | heap=  23.36 us | speedup=188.08x [186.74, 189.35] | rIQR= 1.09% | p=6.10e-05 | d=+1.00 | hash=0x14044314 | PASS
+TOPK k= 32 (heap= 256 B) | qsort= 4467.29 us | heap=  25.80 us | speedup=172.57x [170.93, 174.13] | rIQR= 1.48% | p=6.10e-05 | d=+1.00 | hash=0x16fd5078 | PASS
+TOPK k= 64 (heap= 512 B) | qsort= 4472.53 us | heap=  33.75 us | speedup=132.11x [130.95, 134.17] | rIQR= 2.85% | p=6.10e-05 | d=+1.00 | hash=0x91ba47b9 | PASS
+TOPK k=128 (heap=1024 B) | qsort= 4585.89 us | heap=  52.43 us | speedup= 86.94x [ 86.15,  87.50] | rIQR= 2.16% | p=6.10e-05 | d=+1.00 | hash=0x6d78d2a6 | PASS
+TOPK k=256 (heap=2048 B) | qsort= 4533.46 us | heap=  92.06 us | speedup= 49.56x [ 49.21,  50.21] | rIQR= 1.41% | p=6.10e-05 | d=+1.00 | hash=0x684caa86 | PASS
+PARITY_ALL_OK | SINK=0x0000000000000000

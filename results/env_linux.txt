@@ -1,0 +1,16 @@
+=== ENV ===
+Linux linux-arrow-lake-host 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+Description:	Ubuntu 26.04.1 LTS
+CPU(s):                                    24
+cache de L1d:                              768 KiB (20 instâncias)
+cache de L1i:                              1,3 MiB (20 instâncias)
+cache de L2:                               40 MiB (12 instâncias)
+cache de L3:                               36 MiB (1 instância)
+P-cores (cpu_core): 0-7
+E-cores (cpu_atom): 8-23
+irqbalance: not running
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU objdump (GNU Binutils for Ubuntu) 2.46
+Python 3.14.4
+powersave
+1.49 1.40 1.25 2/1551 1707310

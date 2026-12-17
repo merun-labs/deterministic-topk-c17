@@ -202,6 +202,8 @@ static inline void sift_down_min(item_t *h, size_t k, size_t idx) {
 }
 
 NOINLINE void topk_minheap_det(const item_t *in, size_t n, item_t *out, size_t k) {
+    /* Fail-closed stack-bound guard: prevent stack-buffer-overflow when k > MAX_K or k > n */
+    if (k == 0u || k > MAX_K || k > n) return;
     /* Stack buffer <= 256 * 8 = 2048 B (< 4096 B Windows __chkstk threshold!) */
     item_t heap[MAX_K];
     for (size_t i = 0; i < k; ++i) heap[i] = in[i];

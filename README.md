@@ -1,6 +1,6 @@
-# `deterministic-topk-c17` — Cross-Libc `qsort` Instability & L1D Min-Heap Top-k (`ZND-13 v1.1`)
+# `deterministic-topk-c17` — Cross-Libc `qsort` Instability & L1D Min-Heap Top-k (`ZND-13 v1.2`)
 
-Reproducible, zero-dependency ISO C17 artifact accompanying **ZND-13 (`v1.1`, ACM/IEEE/USENIX empirical standard)**:
+Reproducible, zero-dependency ISO C17 artifact accompanying **ZND-13 (`v1.2.0`, ACM/USENIX artifact evaluation guidelines)**:
 > *Deterministic Top-k Selection with Total Lexicographic Tie-Breaking in L1D Cache*  
 > Author: **R. Morbeck** (Merun Labs, Brasília, DF, Brazil · ORCID [`0009-0009-8291-4263`](https://orcid.org/0009-0009-8291-4263))
 
@@ -14,7 +14,7 @@ Reproducible, zero-dependency ISO C17 artifact accompanying **ZND-13 (`v1.1`, AC
   - Ubuntu 26.04 / GNU `glibc` naive `qsort`: `0x4eb23fbbc3454806`
   - Total-order `(score DESC, id ASC)` & L1D Min-Heap on **BOTH OSes**: **`0x4eb23fbbc3454806`** (bit-identical)
 - **Static ISA Gate (`ZND-06`):** `topk_minheap_det` certified **`0 FP / 0 FMA / 0 DIV / 0 __chkstk / 0 EVEX`** on both MSVC (`168 insns`) and GCC (`255 insns`).
-- **ABBA Speedup vs. `qsort` (`N=65,536`, `k=1..256`, stack `<= 2 KiB`):** **`48.5×–205.9×`** on bare-metal Intel Arrow Lake (`8/8 PASS`, `rIQR 0.62%–3.36%`) and **`64.5×–215.4×`** on AMD Zen 2.
+- **ABBA Speedup vs. `qsort` (`N=65,536`, `k=1..256`, stack `<= 2 KiB`):** **`49.6×–206.5×`** on bare-metal Intel Arrow Lake v1.2 ([`results/linux_arrow_lake_v12.txt`](results/linux_arrow_lake_v12.txt), `8/8 PASS`, `rIQR 0.77%–2.85%`; v1.1 `48.5×–205.9×`) and **`64.5×–215.4×`** on AMD Zen 2.
 
 ## Build & Reproduce
 ```bash
